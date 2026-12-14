@@ -1,0 +1,17 @@
+[Unit]
+Description=Makle P2 API de documentos
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/proyecto/servicio-firma-electronica-interna
+EnvironmentFile=%h/proyecto/servicio-firma-electronica-interna/.env.p2
+ExecStart=/usr/bin/python3 api_documentos.py --host 127.0.0.1 --port 3002
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,18 @@
+[Unit]
+Description=P6 - API HTTP para firma y verificacion (G2/G10)
+Requires=p6-firmad.service
+After=p6-firmad.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/firma_electronica/firmad_prototipo
+EnvironmentFile=%h/firma_electronica/firmad_prototipo/integracion_p6/.env.p6
+Environment=P6_REQUIRE_EDGE_PAIR=1
+ExecStart=/usr/bin/python3 -m integracion_p6.api
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

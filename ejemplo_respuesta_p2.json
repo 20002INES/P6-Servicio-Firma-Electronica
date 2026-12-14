@@ -1,0 +1,18 @@
+{
+  "documentos": [
+    {
+      "id": "e306da30-5902-4d1e-b41a-483040b37ac9",
+      "nombre": "Ejemplo sintetico P2 (sin firma)",
+      "tipo": "contrato",
+      "mime_type": "text/plain",
+      "tamano_bytes": 98,
+      "sha256": "6fddfefbd78ab20162dedd6e82f4ae657adcbe28fd666e5ce1f5f224a2df797b",
+      "creado_en": "2026-12-07T17:06:15.814533+00:00",
+      "texto": "DOCUMENTO SINTETICO DE PRUEBA P2. Obligacion: entregar un informe mensual. No tiene firma digital.",
+      "archivo_url": "/api/documentos/e306da30-5902-4d1e-b41a-483040b37ac9/archivo"
+    }
+  ],
+  "total": 1,
+  "limit": 50,
+  "offset": 0
+}

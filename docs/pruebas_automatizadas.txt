@@ -1,0 +1,25 @@
+test_01_health (integracion_p6.tests.test_api.TestsPasarela.test_01_health) ... ok
+test_02_firma_y_verificacion_g2 (integracion_p6.tests.test_api.TestsPasarela.test_02_firma_y_verificacion_g2) ... ok
+test_03_documento_modificado (integracion_p6.tests.test_api.TestsPasarela.test_03_documento_modificado) ... ok
+test_04_acceso_g10 (integracion_p6.tests.test_api.TestsPasarela.test_04_acceso_g10) ... ok
+test_05_token_invalido (integracion_p6.tests.test_api.TestsPasarela.test_05_token_invalido) ... ok
+test_06_json_incorrecto (integracion_p6.tests.test_api.TestsPasarela.test_06_json_incorrecto) ... ok
+test_07_base64_invalido (integracion_p6.tests.test_api.TestsPasarela.test_07_base64_invalido) ... ok
+test_08_firma_mal_formada (integracion_p6.tests.test_api.TestsPasarela.test_08_firma_mal_formada) ... ok
+test_09_tipo_incorrecto (integracion_p6.tests.test_api.TestsPasarela.test_09_tipo_incorrecto) ... ok
+test_10_extension_binaria_no_se_procesa (integracion_p6.tests.test_api.TestsPasarela.test_10_extension_binaria_no_se_procesa) ... ok
+test_11_archivo_mayor_720kib (integracion_p6.tests.test_api.TestsPasarela.test_11_archivo_mayor_720kib) ... ok
+test_12_ruta_no_existente (integracion_p6.tests.test_api.TestsPasarela.test_12_ruta_no_existente) ... ok
+test_01_g2_correcto (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_01_g2_correcto) ... ok
+test_02_g10_correcto (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_02_g10_correcto) ... ok
+test_03_edge_g2_bearer_g10 (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_03_edge_g2_bearer_g10) ... ok
+test_04_edge_g10_bearer_g2 (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_04_edge_g10_bearer_g2) ... ok
+test_05_sin_clave_externa (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_05_sin_clave_externa) ... ok
+test_06_clave_externa_incorrecta (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_06_clave_externa_incorrecta) ... ok
+test_07_sin_bearer (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_07_sin_bearer) ... ok
+test_08_firma_y_verificacion_g2 (integracion_p6.tests.test_aislamiento.TestsAislamiento.test_08_firma_y_verificacion_g2) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.538s
+
+OK

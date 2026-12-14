@@ -1,0 +1,27 @@
+[Unit]
+Description=P6 - API HTTP local de firma
+Wants=p6-firmad.service
+After=p6-firmad.service
+
+[Service]
+Type=simple
+User=p6api
+Group=p6api
+WorkingDirectory=/opt/p6-firma
+EnvironmentFile=/etc/p6-firma/api.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -m integracion_p6.api
+Restart=always
+RestartSec=2s
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+LimitCORE=0
+CPUQuota=100%
+MemoryMax=512M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

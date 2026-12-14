@@ -1,0 +1,15 @@
+[Unit]
+Description=P6 - Servicio de firma Ed25519 en C
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/firma_electronica/firmad_prototipo
+ExecStart=%h/firma_electronica/firmad_prototipo/firmad
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

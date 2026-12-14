@@ -1,0 +1,4 @@
+Prueba independiente OpenSSL CLI; no es medición de P6 ni de IHC.
+OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)
+Originales válidos: 10/10; alterados rechazados: 10/10; firma: 64 bytes
+Mediana de firma CLI (incluye arranque del proceso): 4.314 ms

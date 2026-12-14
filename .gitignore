@@ -1,0 +1,45 @@
+# Ejecutable compilado
+firmad
+# Material criptográfico y claves
+keys/
+*.pem
+# Datos y resultados generados en las pruebas
+firma.json
+firma.bin
+informe.txt
+resultados_extra.json
+documento_alterado.txt
+# Python
+__pycache__/
+*.pyc
+
+# Makle P2: secretos y almacenamiento
+.env.p2
+data/
+
+# P6 - Credenciales y claves privadas
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+keys/
+*.pem
+*.key
+
+# P6 - Documentos y resultados locales
+firma*.json
+resultados_*.json
+P6_Documentos_Prueba/
+
+# P6 - Respaldos y archivos generados
+respaldo_*/
+*.tar.gz
+*.zip
+*.deb
+*.bin
+__pycache__/
+*.pyc
+
+# Métricas generadas localmente
+resultados_p6.json

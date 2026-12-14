@@ -1,0 +1,24 @@
+[Unit]
+Description=P6 - Demonio de firma Ed25519
+After=network.target
+
+[Service]
+Type=simple
+User=p6firmad
+Group=p6firmad
+WorkingDirectory=/opt/p6-firma
+ExecStart=/opt/p6-firma/firmad
+Restart=always
+RestartSec=2s
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+LimitCORE=0
+CPUQuota=100%
+MemoryMax=256M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target
